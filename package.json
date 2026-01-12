@@ -1,0 +1,7 @@
+{
+    "name": "perttier-tutorial",
+    "license": "UNLICENSED",
+    "devDependencies": {
+        "prettier": "^3.7.4"
+    }
+}
